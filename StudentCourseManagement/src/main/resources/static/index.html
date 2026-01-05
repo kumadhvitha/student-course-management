@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Course Management</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    </head>
+    <body class="bg-light">
+        <div class="container mt-5">
+            <div class="card">
+                <div class="card-body">
+                <form class="row" id="courseForm">
+                    <input type="hidden" id="courseId">
+                    <div>
+                        <input type="text" placeholder="Course title" class="form-control" id="courseTitle" required>
+                    </div>
+                    <div>
+                         <input type="number" placeholder="Credits" class="form-control" id="credit" required>
+                    </div>
+                    <div>
+                        <button type="submit"> Save </button>
+                    </div>
+                </form>
+                <table class="table table-bordered text-center">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Title</th>
+                            <th>Credits</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="courseTable">
+
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+    </body>
+</html>
